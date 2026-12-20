@@ -6,7 +6,8 @@ M.S. student, Electro-Optical Engineering, **National Formosa University**, Taiw
 B.Tech, Artificial Intelligence and Data Science, JNTU Kakinada, India (2024)
 
 💼 Open to AI / ML / Computer Vision roles **worldwide** from **February 2027**, ready to relocate
-🌐 **Portfolio: [kamodula-pavan.github.io](https://kamodula-pavan.github.io)** · 📫 kamodulapavan@gmail.com · [LinkedIn](https://www.linkedin.com/in/pavan-kamodula-8b8108295)
+🌐 **Portfolio: [kamodula-pavan.github.io](https://kamodula-pavan.github.io)** · 📫 kamodulapavan@gmail.com · [LinkedIn](https://www.linkedin.com/in/pavan-kamodula-8b8108295)  
+📄 **Resume:** [English (PDF)](https://kamodula-pavan.github.io/resume/Pavan_Kamodula_Resume.pdf) · [中文履歷 (PDF)](https://kamodula-pavan.github.io/resume/Pavan_Kamodula_Resume_zh-TW.pdf)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kamodula--pavan.github.io-0B6B61?style=for-the-badge)](https://kamodula-pavan.github.io)
 
