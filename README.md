@@ -1,43 +1,50 @@
-# Hi, I'm Pavan Kamodula
+# Hi, I'm Pavan Kamodula 👋
 
-**AI / Computer Vision Engineer** · M.S. in Artificial Intelligence, National Formosa University, Taiwan (graduating January 2027)
+**AI / Computer Vision Engineer** — deep learning research, robust model evaluation, and deployable vision systems.
 
-I build computer-vision systems for **industrial inspection**, from model training
-and honest evaluation to a deployable API. I'm also a Research Assistant working on
-robust deep-learning steganography.
+M.S. student, Electro-Optics and Materials Science, **National Formosa University**, Taiwan (Feb 2025 – Jan 2027) · Research Assistant, AI R&D lab
+B.Tech, Artificial Intelligence and Data Science, JNTU Kakinada, India (2024)
 
-📍 Taiwan · 💼 Open to AI / ML / Computer Vision engineering roles from February 2027 ·
-[LinkedIn](https://www.linkedin.com/in/pavan-kamodula-8b8108295)
+📍 Taiwan · 💼 Open to AI / ML / Computer Vision roles in Taiwan from **February 2027**
+📫 kamodulapavan@gmail.com · [LinkedIn](https://www.linkedin.com/in/pavan-kamodula-8b8108295)
 
 ---
 
-## Featured projects
+## ⭐ Featured work
+
+### 🔐 [Mamba-INN: Robust Multimodal Biometric Steganography](https://github.com/Kamodula-Pavan/mamba-multimodal-steganography) — *Master's thesis*
+An invertible network that hides a **face, a fingerprint and a retina scan in one photo** and recovers all three after noise, dropout or JPEG.
+- New coupling subnet with a **VMamba-style SS2D (selective state-space) branch**: best stego quality among robust models (LPIPS 0.158) with **2.5× fewer FLOPs** than the CNN baseline
+- Recovered faces are **100% verifiable by ArcFace** under noise, dropout and cropout. Results come from 4 seeds and Holm-corrected paired tests
+- Full security audit: real JPEG, SourceAFIS fingerprint matching, SRNet steganalysis
+- `PyTorch` `Mamba / SSM` `invertible networks` `LPIPS` `ArcFace` `statistical testing`
 
 ### 🔍 [Industrial Defect Detection API](https://github.com/Kamodula-Pavan/Industrial-defect-detection-API)
-YOLO11 detector for 6 types of PCB defects, served as a production-style **FastAPI** service in **Docker** with tests and CI.
-- **0.95 mAP@0.5** on the 500-image DeepPCB test set · 0.92 F-score at a validation-tuned threshold
-- REST endpoints for single, batch and annotated-image inference, with PASS/FAIL verdicts
-- `PyTorch` `Ultralytics YOLO11` `FastAPI` `Docker` `GitHub Actions` `pytest`
+YOLO11 detector for 6 types of PCB defects, served as a **FastAPI** service in **Docker** with tests and CI.
+- **0.95 mAP@0.5** and **0.92 F-score** on the 500-image DeepPCB test set, with the threshold tuned on validation only
+- Single, batch and annotated-image endpoints with PASS/FAIL verdicts
+- `Ultralytics YOLO11` `FastAPI` `Docker` `GitHub Actions` `pytest`
 
 ### 🧩 [AI Optical Inspection](https://github.com/Kamodula-Pavan/ai-optical-inspection)
-Training-free golden-template AOI: ECC alignment, tolerance-band comparison and topology rules that classify opens, shorts, mousebites, spurs, spurious copper and pin-holes.
-- **0.93 localisation F-score**, 0.84 with the correct class, on the DeepPCB test set
-- **27 ms per image** on a single CPU thread, with no training data and no GPU
-- An ablation shows why alignment matters: 0.80 vs 0.10 F-score under 6 px misregistration
-- `OpenCV` `NumPy` `image registration` `morphology`
+Training-free golden-template **AOI**: ECC alignment, tolerance-band comparison and topology rules for 6 PCB defect types.
+- **0.93 localisation F-score** at **27 ms per image** on one CPU thread, with no training data
+- An ablation shows alignment holds 0.80 F-score under 6 px misregistration, versus 0.10 without it
+- `OpenCV` `image registration` `morphology`
 
-### 🔐 [Multimodal Biometric Steganography](https://github.com/Kamodula-Pavan/mamba-multimodal-steganography) · *research in progress*
-Master's research on an invertible, robust steganography network built on a Mamba
-(state-space model) framework, for face, fingerprint and retinal data.
+### Other research (lab projects, code on request)
+- **Federated-learning ICMP flood detection for industrial control systems.** ADASYN balancing across clients on Edge-IIoT, CIC-IoT 2023 and CIC-IDS 2017 · `TensorFlow` `Federated Learning`
+- **Deep feature matching pipeline.** SuperPoint / DISK + LightGlue correspondences · `PyTorch` `OpenCV`
 
 ---
 
-## Skills
+## 🛠️ Skills
 
-**ML / CV:** PyTorch · Ultralytics YOLO · OpenCV · object detection · image registration · model evaluation
-**Engineering:** Python · FastAPI · Docker · GitHub Actions CI · pytest · Git
-**Research:** state-space models (Mamba) · steganography · reproducible experiments
+| | |
+|---|---|
+| **Deep learning** | PyTorch, TensorFlow/Keras, state-space models (Mamba), invertible networks, YOLO, federated learning |
+| **Computer vision** | OpenCV, detection, feature matching (LightGlue), image registration, biometrics (face, fingerprint, retina) |
+| **Evaluation** | multi-seed experiments, ablations, paired statistical tests, robustness and security audits |
+| **Engineering** | Python, C/C++, FastAPI, Docker, GitHub Actions, pytest, Linux GPU servers, Git |
+| **AI-assisted development** | LLM coding assistants and agents for prototyping, literature review, experiment automation and documentation |
 
-## Experience
-
-**Research Assistant**, AI Research & Development, National Formosa University · Feb 2025 – present
+**Languages:** English (professional) · 中文 (beginner)
