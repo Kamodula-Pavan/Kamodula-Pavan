@@ -2,11 +2,13 @@
 
 **AI / Computer Vision Engineer** — deep learning research, robust model evaluation, and deployable vision systems.
 
-M.S. student, Electro-Optics and Materials Science, **National Formosa University**, Taiwan (Feb 2025 – Jan 2027) · Research Assistant, AI R&D lab
+M.S. student, Electro-Optical Engineering, **National Formosa University**, Taiwan (Feb 2025 – Jan 2027) · Research Assistant, AI R&D lab
 B.Tech, Artificial Intelligence and Data Science, JNTU Kakinada, India (2024)
 
 📍 Taiwan · 💼 Open to AI / ML / Computer Vision roles in Taiwan from **February 2027**
-📫 kamodulapavan@gmail.com · [LinkedIn](https://www.linkedin.com/in/pavan-kamodula-8b8108295)
+🌐 **Portfolio: [kamodula-pavan.github.io](https://kamodula-pavan.github.io)** · 📫 kamodulapavan@gmail.com · [LinkedIn](https://www.linkedin.com/in/pavan-kamodula-8b8108295)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-kamodula--pavan.github.io-0B6B61?style=for-the-badge)](https://kamodula-pavan.github.io)
 
 ---
 
