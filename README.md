@@ -19,17 +19,19 @@ An invertible network that hides a **face, a fingerprint and a retina scan in on
 - Full security audit: real JPEG, SourceAFIS fingerprint matching, SRNet steganalysis
 - `PyTorch` `Mamba / SSM` `invertible networks` `LPIPS` `ArcFace` `statistical testing`
 
-### 🔍 [Industrial Defect Detection API](https://github.com/Kamodula-Pavan/Industrial-defect-detection-API)
-YOLO11 detector for 6 types of PCB defects, served as a **FastAPI** service in **Docker** with tests and CI.
-- **0.95 mAP@0.5** and **0.92 F-score** on the 500-image DeepPCB test set, with the threshold tuned on validation only
-- Single, batch and annotated-image endpoints with PASS/FAIL verdicts
-- `Ultralytics YOLO11` `FastAPI` `Docker` `GitHub Actions` `pytest`
+<img src="https://raw.githubusercontent.com/Kamodula-Pavan/mamba-multimodal-steganography/main/assets/architecture.svg" alt="Mamba-INN architecture" width="720">
 
 ### 🧩 [AI Optical Inspection](https://github.com/Kamodula-Pavan/ai-optical-inspection)
 Training-free golden-template **AOI**: ECC alignment, tolerance-band comparison and topology rules for 6 PCB defect types.
 - **0.93 localisation F-score** at **27 ms per image** on one CPU thread, with no training data
 - An ablation shows alignment holds 0.80 F-score under 6 px misregistration, versus 0.10 without it
 - `OpenCV` `image registration` `morphology`
+
+### 🔍 [Industrial Defect Detection API](https://github.com/Kamodula-Pavan/Industrial-defect-detection-API)
+YOLO11 detector for 6 types of PCB defects, served as a **FastAPI** service in **Docker** with tests and CI.
+- **0.95 mAP@0.5** and **0.92 F-score** on the 500-image DeepPCB test set, with the threshold tuned on validation only
+- Single, batch and annotated-image endpoints with PASS/FAIL verdicts
+- `Ultralytics YOLO11` `FastAPI` `Docker` `GitHub Actions` `pytest`
 
 ### Other research (lab projects, code on request)
 - **Federated-learning ICMP flood detection for industrial control systems.** ADASYN balancing across clients on Edge-IIoT, CIC-IoT 2023 and CIC-IDS 2017 · `TensorFlow` `Federated Learning`
