@@ -15,10 +15,10 @@ B.Tech, Artificial Intelligence and Data Science, JNTU Kakinada, India (2024)
 
 ## ⭐ Featured work
 
-### 🔐 [Mamba-INN: Robust Multimodal Biometric Steganography](https://github.com/Kamodula-Pavan/mamba-multimodal-steganography) — *Master's thesis*
-An invertible network that hides a **face, a fingerprint and a retina scan in one photo** and recovers all three after noise, dropout or JPEG.
-- New coupling subnet with a **VMamba-style SS2D (selective state-space) branch**: best stego quality among robust models (LPIPS 0.158) with **2.5× fewer FLOPs** than the CNN baseline
-- Recovered faces are **100% verifiable by ArcFace** under noise, dropout and cropout. Results come from 4 seeds and Holm-corrected paired tests
+### 🔐 [Mamba-INN Stego: Invertible Multimodal Biometric Steganography](https://github.com/Kamodula-Pavan/mamba-multimodal-steganography) — *Master's thesis*
+An invertible network that hides a **face, a fingerprint and a retinal image in one 256×256 photo (10 bits per pixel)** and recovers all three after noise, dropout, cropout or JPEG. Thesis: *An Invertible, Robust Steganography Network Based on a Mamba Unified Framework for Multimodal Face, Fingerprint, and Retinal Secret Data Steganography* (2026).
+- New coupling subnet with a **VMamba-style SS2D (selective state-space) branch**: best stego quality among robust models (LPIPS 0.158 vs 0.195 CNN, 0.199 HiNet-style) with **1.01M parameters and 2.5× fewer FLOPs** than the CNN baseline
+- Recovered faces are **100% verifiable by ArcFace** under noise, dropout and cropout. Significantly better than the CNN in 30 of 38 Holm-corrected paired tests (160 images, 4 seeds)
 - Full security audit: real JPEG, SourceAFIS fingerprint matching, SRNet steganalysis
 - `PyTorch` `Mamba / SSM` `invertible networks` `LPIPS` `ArcFace` `statistical testing`
 
