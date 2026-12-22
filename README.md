@@ -24,6 +24,13 @@ An invertible network that hides a **face, a fingerprint and a retinal image in 
 
 <img src="https://raw.githubusercontent.com/Kamodula-Pavan/mamba-multimodal-steganography/main/assets/architecture.svg" alt="Mamba-INN architecture" width="720">
 
+### 🤖 [PCB-AOI Assistant](https://github.com/Kamodula-Pavan/pcb-aoi-assistant) — *LLM / VLM*
+Optical-inspection assistant: a vision-language model explains each defect, and a RAG assistant answers operators' questions with cited sources.
+- **Qwen3-VL** reads the tested board, the reference and a change map, and answers in a fixed **JSON schema**; 4 prompt variants compared
+- Bilingual (EN/中文) **RAG** over procedures and a SQLite defect log, with a structured-output planner; invented citations are removed
+- Detector underneath: **94.9% mAP** on all 500 DeepPCB test boards, **15 ms** per board on CPU
+- `Qwen3-VL` `Ollama` `vLLM` `RAG` `prompt engineering` `FastAPI` `Docker`
+
 ### 🧩 [AI Optical Inspection](https://github.com/Kamodula-Pavan/ai-optical-inspection)
 Training-free golden-template **AOI**: ECC alignment, tolerance-band comparison and topology rules for 6 PCB defect types.
 - **0.93 localisation F-score** at **27 ms per image** on one CPU thread, with no training data
